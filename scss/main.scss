@@ -379,6 +379,10 @@ section {
          }
          .prof-text {
            font-size: $text-size;
+
+           p + p {
+             margin-top: 1lh;
+           }
          }
        }
     }

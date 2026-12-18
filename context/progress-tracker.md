@@ -47,6 +47,10 @@ Reflect the actual state of the project, not the intended state.
 - [x] Swapped the two card backgrounds: Anki now uses `passenger.jpg`, and Responsive Portfolio Website uses `amplifier.jpg`. Recompiled `dist/css/main.css` with Node Sass.
 - [x] Static checks passed for card order, uppercase titles, source and compiled image mappings, and destination/image existence. No browser visual check was run for this content-only update.
 
+### About page paragraph spacing
+
+- [x] Added one line of space between adjacent biography paragraphs. Compiled with Node Sass and verified the CSS change is scoped to the About page.
+
 ## In Progress
 
 - None.
