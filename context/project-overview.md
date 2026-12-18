@@ -19,7 +19,7 @@ This responsive personal portfolio website showcases my work in **machine learni
 
 - **Responsive design** – Adapts to different screen sizes and device orientations.
 - **Interactive homepage** – Features a hero section with direct navigation to project categories.
-- **Project categories** – Organizes projects by technical field for easy browsing.
+- **Project categories** – Organizes projects into Machine Learning, Artificial Intelligence, and Software development with AI for easy browsing.
 - **Project cards** – Displays project titles, brief descriptions, and background images in a responsive grid.
 - **Project detail pages** – Provides in-depth descriptions of individual projects, including their objectives, implementation, and results.
 - **Source code and media access** – Provides links to repositories, demonstrations, and supporting materials.

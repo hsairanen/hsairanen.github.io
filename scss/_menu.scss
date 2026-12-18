@@ -52,9 +52,9 @@ header{
     font-size: $menu-links-size;
     grid-area: da;
   }
-  .item-wp{
+  .item-sdai{
     font-size: $menu-links-size;
-    grid-area: wp;
+    grid-area: sdai;
     margin-bottom: 1rem;
   }
   .item-ab{
@@ -78,8 +78,9 @@ header{
 
   .menu-nav{
       display: grid;
+      max-width: calc(100% - 2rem);
       grid-template-areas: 'name name' 'line line'
-      'po po' 'ml ml' 'da da' 'wp wp' 'abicon ab' 'coicon co';
+      'po po' 'ml ml' 'da da' 'sdai sdai' 'abicon ab' 'coicon co';
       grid-gap: 2px;
       list-style: none;
   }
