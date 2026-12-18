@@ -6,7 +6,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet">
   <script src="https://kit.fontawesome.com/2ea0628dce.js" crossorigin="anonymous"></script>
   <link rel="stylesheet" href="/dist/css/main.css">
-  <title>ANKI AI FLASHCARDS</title>
+  <title>ANKI AI FLASHCARDS | My Portfolio</title>
 </head>
 <body>
   <div class="container">
@@ -56,7 +56,11 @@
         <h2 id="overview-heading">Project overview</h2>
         <p>Having lived in Spain, I developed a love for learning Spanish. To spend less time creating flashcards and more time studying, I built <strong>an AI-powered Anki add-on</strong> that turns a single Spanish word into a ready-to-study flashcard. Using Google Gemini and an external image library, it automatically generates an English translation, a Spanish definition, a natural example sentence, and a relevant image, all directly within Anki.</p>
       </section>
-      <section class="project-overview" aria-labelledby="tech-stack-heading">
+      <section class="project-overview" aria-labelledby="architecture-heading">
+        <h2 id="architecture-heading">Architecture</h2>
+        <p>The project follows a <strong>layered architecture</strong> that incorporates the <strong>ports and adapters pattern</strong> to separate the user interface, application logic, and external services. This modular design improves maintainability and makes it easier to support alternative AI models, image providers, and additional languages in the future.</p>
+      </section>
+            <section class="project-overview" aria-labelledby="tech-stack-heading">
         <h2 id="tech-stack-heading">Tech stack</h2>
         <ul>
           <li><strong>Python</strong> &ndash; Core programming language for the add-on and application logic.</li>
@@ -68,10 +72,6 @@
           <li><strong>Keyring</strong> &ndash; Secure API key storage using Windows Credential Manager.</li>
           <li><strong>REST APIs and JSON</strong> &ndash; Communication with external services.</li>
         </ul>
-      </section>
-      <section class="project-overview" aria-labelledby="architecture-heading">
-        <h2 id="architecture-heading">Architecture</h2>
-        <p>The project follows a <strong>layered architecture</strong> that incorporates the <strong>ports and adapters pattern</strong> to separate the user interface, application logic, and external services. This modular design improves maintainability and makes it easier to support alternative AI models, image providers, and additional languages in the future.</p>
       </section>
       <section class="project-overview" aria-labelledby="features-heading">
         <h2 id="features-heading">Key Features</h2>

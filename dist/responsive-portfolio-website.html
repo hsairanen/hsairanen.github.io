@@ -54,9 +54,75 @@
       <h2 class="project-category">SOFTWARE DEVELOPMENT WITH AI</h2>
       <section class="project-overview" aria-labelledby="overview-heading">
         <h2 id="overview-heading">Project overview</h2>
-        <p>Details coming soon</p>
+        <p>In 2020, while on maternity leave, I wanted to improve my front-end development skills and ended up building this responsive portfolio website from scratch using HTML, CSS, and vanilla JavaScript. This was well before generative AI tools became widely available, and it took me a few months to learn the ropes and bring the site to life. I particularly remember enjoying animating the letters on the homepage.
+
+        Although I made a few AI-assisted tweaks to the site in 2026, I wanted to preserve its original design, layout, and core code as a reminder of the hard work that went into building it.</p>
       </section>
-      <a class="project-source" href="https://github.com/hsairanen/hsairanen.github.io">Source code</a>
+      <section class="project-overview" aria-labelledby="ux-heading">
+        <h2 id="ux-heading">Design principles and user experience (UX)</h2>
+        <p>
+          My goal was to create a visually distinctive yet intuitive portfolio
+          that allows visitors to explore my work with minimal effort. I chose
+          a predominantly monochromatic color palette, bold typography, and
+          image-based project cards to establish a clear visual hierarchy.
+          Responsive layouts accommodate different screen sizes and device
+          orientations.
+        </p>
+        <p>
+          Several of <strong>Jakob Nielsen's usability heuristics</strong> are reflected in the design.
+        </p>
+        <ul>
+          <li>
+            <strong>Visibility of system status</strong> &ndash;
+            Hover effects and animated menu transitions provide immediate
+            visual feedback in response to user actions.
+          </li>
+          <li>
+            <strong>User control and freedom</strong> &ndash;
+            Visitors can close the navigation menu at any time and return
+            from individual project pages to their original project category
+            using the Back button.
+          </li>
+          <li>
+            <strong>Recognition rather than recall</strong> &ndash;
+            Visible project categories, descriptive titles, image-based
+            project cards, and consistent navigation across pages help
+            visitors find relevant content without having to remember
+            where it is located.
+          </li>
+          <li>
+            <strong>Flexibility and efficiency of use</strong> &ndash;
+            Visitors can explore the portfolio by scrolling, selecting
+            a category directly from the homepage, or using the
+            navigation menu.
+          </li>
+          <li>
+            <strong>Aesthetic and minimalist design</strong> &ndash;
+            A limited color palette, minimal visual clutter, and concise
+            project descriptions keep the focus on the projects themselves.
+          </li>
+        </ul>
+
+        <p>
+          Together, these design principles help reduce cognitive load while
+          keeping technical details accessible to visitors who wish to explore
+          individual projects in greater depth.
+        </p>
+      </section>
+      <section class="project-overview" aria-labelledby="tech-stack-heading">
+        <h2 id="tech-stack-heading">Tech stack</h2>
+        <p>The portfolio is a static, multi-page website built around the principle of separation of concerns. HTML defines the content and structure, Sass handles styling and responsive layouts, and vanilla JavaScript provides interactivity and triggers animations. Shared styles and scripts ensure consistency across pages, while modular Sass files make the design easier to maintain and extend.</p>
+        <ul>
+          <li><strong>HTML5</strong> &ndash; Semantic page structure, content, and navigation.</li>
+          <li><strong>SCSS</strong> &ndash; Modular stylesheets, reusable variables, and mixins.</li>
+          <li><strong>CSS</strong> &ndash; Responsive layouts and project card grids. Animated typography, navigation, and hover effects.</li>
+          <li><strong>Vanilla JavaScript (ES6+)</strong> &ndash; DOM manipulation, event handling, and interactive elements. </li>
+        </ul>
+      </section>
+       <section class="project-overview" aria-labelledby="resources-heading">
+        <h2 id="resources-heading">Demo and Source code</h2>
+        <a class="project-source" href="https://github.com/hsairanen/hsairanen.github.io">Source code</a>
+      </section>
     </main>
   </div>
   <script src="/dist/js/main.js"></script>
