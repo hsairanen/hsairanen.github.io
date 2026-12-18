@@ -1,0 +1,67 @@
+﻿// Shared layout for project detail pages.
+.project-page {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 7rem 2rem 3rem;
+  overflow-wrap: anywhere;
+
+  .project-back,
+  .project-source {
+    display: inline-block;
+    color: $text-color;
+    font-size: $text-size;
+    font-weight: 700;
+    padding: 0.5rem 0;
+    border-bottom: $line-size solid transparent;
+
+    &:hover,
+    &:focus-visible {
+      border-bottom-color: $text-color;
+    }
+  }
+
+  .project-title {
+    margin-top: 2rem;
+    font-size: $h1-size-px;
+    line-height: 1.15;
+  }
+
+  .project-category {
+    margin-top: 1rem;
+    font-size: $h2-size-px;
+    font-weight: 300;
+    line-height: 1.4;
+  }
+
+  .project-overview {
+    margin: 3rem 0 1.5rem;
+
+    h2 {
+      margin-bottom: 1rem;
+      font-size: $h2-size-px;
+    }
+
+    p {
+      font-size: $text-size;
+      line-height: 1.6;
+    }
+  }
+}
+
+@include mediaMd {
+  .project-page {
+    padding-right: 1.5rem;
+    padding-left: 1.5rem;
+
+    .project-title {
+      font-size: $h1-size;
+    }
+  }
+}
+
+@include mediaSm {
+  .project-page {
+    padding-right: 1rem;
+    padding-left: 1rem;
+  }
+}

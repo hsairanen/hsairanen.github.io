@@ -101,7 +101,6 @@ with project imagery providing additional color.
 - Provide consistent hover, focus, and active states.
 - Keep animations purposeful and unobtrusive.
 - Respect reduced-motion preferences.
-- Ensure interactions work with mouse, keyboard, and touch input.
 
 ## Responsive Behavior
 
@@ -121,3 +120,4 @@ with project imagery providing additional color.
 - Avoid redesigning existing components unless requested.
 - Ensure UI changes remain consistent across all supported
   screen sizes and orientations.
+- Existing accessibility gaps may be addressed incrementally in separate tasks. Reusing an existing component does not require fixing all of its accessibility gaps within the current feature.

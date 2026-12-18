@@ -18,6 +18,7 @@ The portfolio is a static website. HTML files contain the page content and proje
 - `index.html` — Defines the homepage, category anchors, and project cards. Edit project content here.
 - `dist/about.html` and `dist/contact.html` — Define the About and Contact pages. Each page, including the homepage, contains its own copy of the navigation markup.
 - `scss/` — Contains the style source. `main.scss` imports partials for configuration, navigation, animations, and responsive layouts.
+- Project subpages under `dist/` — One static HTML file for each homepage card with a Read More link. Each reuses the shared navigation and script, links Back to its homepage category, and uses `scss/_project.scss` for its layout.
 - `dist/css/` — Contains the compiled `main.css`. Make style changes in `scss/` and recompile.
 - `dist/js/` — Contains the shared browser script, `main.js`. It handles events and toggles CSS classes.
 - `dist/img/` — Stores the profile photo, backgrounds, and project images.
