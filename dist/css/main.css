@@ -69,7 +69,7 @@ header {
   .menu .menu-nav {
     display: grid;
     max-width: calc(100% - 2rem);
-    grid-template-areas: 'name name' 'line line' 'po po' 'ml ml' 'da da' 'sdai sdai' 'abicon ab' 'coicon co';
+    grid-template-areas: 'name name' 'line line' 'po po' 'ml ml' 'da da' 'sdai sdai' 'abicon ab' 'coicon co';
     grid-gap: 2px;
     list-style: none; }
   .menu .menu-link {
@@ -300,10 +300,10 @@ section {
     background: url("/dist/img/light-bulbs.jpg");
     background-size: 100% 100%; }
   .proj-item-sdai1 {
-    background: url("/dist/img/passenger.jpg");
+    background: url("/dist/img/amplifier.jpg");
     background-size: 100% 100%; }
   .proj-item-sdai2 {
-    background: url("/dist/img/amplifier.jpg");
+    background: url("/dist/img/passenger.jpg");
     background-size: 100% 100%; }
   .proj-item-sdai3 {
     background: url("/dist/img/camera.jpg");
@@ -555,9 +555,34 @@ sizes */
     .project-page .project-overview h2 {
       margin-bottom: 1rem;
       font-size: 30px; }
-    .project-page .project-overview p {
+    .project-page .project-overview p,
+    .project-page .project-overview ul {
       font-size: 20px;
       line-height: 1.6; }
+    .project-page .project-overview ul {
+      padding-left: 1.5rem; }
+    .project-page .project-overview li + li {
+      margin-top: 0.75rem; }
+
+.proj-item-sdai2 {
+  grid-template-rows: repeat(4, auto);
+  row-gap: 0.75rem;
+  padding-bottom: 0.75rem; }
+  .proj-item-sdai2 .proj-desc {
+    grid-row: 1 / 5;
+    margin-bottom: -0.75rem; }
+  .proj-item-sdai2 .proj-heading,
+  .proj-item-sdai2 .proj-paragraph,
+  .proj-item-sdai2 .proj-icon,
+  .proj-item-sdai2 .proj-icon2 {
+    align-self: start; }
+  .proj-item-sdai2 .proj-paragraph {
+    grid-row: 2; }
+  .proj-item-sdai2 .proj-icon {
+    grid-row: 3; }
+  .proj-item-sdai2 .proj-icon2 {
+    grid-row: 4;
+    margin-top: 0; }
 
 @media screen and (max-width: 768px) {
   .project-page {

@@ -1,16 +1,16 @@
-﻿# Progress Tracker
+# Progress Tracker
 
 Update this file after every meaningful implementation change.
 Reflect the actual state of the project, not the intended state.
 
 ## Current Phase
 
-- Phase: Feature 02 — Artificial Intelligence Category
+- Phase: Feature 03 — Create content for an Anki project
 - Status: Complete
 
 ## Current Goal
 
-- Renamed Web Programming to Software development with AI across the homepage, every page menu, project categories, and internal navigation.
+- Completed the Anki AI Flashcards card and detail page using the exact supplied content from `context/feature-specs/03-create-content-anki.md`.
 
 ## Completed
 
@@ -32,6 +32,21 @@ Reflect the actual state of the project, not the intended state.
 - [x] Refactored category-specific Sass selectors, menu grid names, and card classes; added heading wrapping and a menu width limit for the longer label; rebuilt `dist/css/main.css` with Node Sass.
 - [x] Static verification passed for all 13 HTML files, 12 menus, 109 local links, 13 local script references, three category/Back pairs, legacy entry points, and renamed compiled selectors. No old visible category labels remain in HTML.
 
+### Feature 03 — Anki AI Flashcards
+
+- [x] Replace the card title, description, Read More destination, and source URL.
+- [x] Rename the detail page to `dist/anki-ai-cards.html`, remove the old URL without a redirect, and add every supplied section and bold emphasis.
+- [x] Extend existing card and project-page styles for readable longer content and lists; compile the stylesheet with Node Sass.
+- [x] Verified every supplied paragraph and list entry, all eight sections, eight tech-stack entries, five features, 13 bold spans, exact title/category, source links, Read More, Back section positioning, and all six compass destinations using local Chrome and a repository-root static server at `http://127.0.0.1:4173`. No browser JavaScript errors or failed local asset responses occurred. Confirmed the old page is absent and no internal HTML references remain.
+- [x] Verified the card and detail-page layouts at 1440×900, 900×1440, 768×1024, 1024×768, 390×844, 844×390, 320×568, and 568×320. Checks passed for text/action bounds, separate card rows, horizontal overflow, and source-link reachability. Visually inspected mobile card and desktop detail-page screenshots.
+
+### Anki card presentation update
+
+- [x] Capitalized the Anki card, detail-page heading, and browser title to `ANKI AI FLASHCARDS`.
+- [x] Moved Anki before Responsive Portfolio Website in the Software development with AI section, placing it first from the left in the existing layout.
+- [x] Swapped the two card backgrounds: Anki now uses `passenger.jpg`, and Responsive Portfolio Website uses `amplifier.jpg`. Recompiled `dist/css/main.css` with Node Sass.
+- [x] Static checks passed for card order, uppercase titles, source and compiled image mappings, and destination/image existence. No browser visual check was run for this content-only update.
+
 ## In Progress
 
 - None.
@@ -39,7 +54,6 @@ Reflect the actual state of the project, not the intended state.
 ## Next Up
 
 - Check the renamed category visually at desktop and mobile sizes when browser access is available.
-- Add project overview content when provided; this feature intentionally uses the specified placeholder.
 - Address the existing deployment path issue in a separate task.
 - Address shared-navigation accessibility in a separate task.
 
@@ -50,7 +64,7 @@ Reflect the actual state of the project, not the intended state.
 
 ## Open Questions
 
-- None for the category rename.
+- None for Feature 03.
 
 ## Architecture Decisions
 
@@ -64,3 +78,4 @@ Reflect the actual state of the project, not the intended state.
 - Feature 02 verification used the repository-root static server at `http://127.0.0.1:4173`. The new card actions were checked for distinct click targets at eight viewport sizes; homepage, menu, detail-page, Back, arrow, and legacy-anchor navigation all passed.
 
 - Category rename: preserved existing local work, updated category documentation, and kept old category/page bookmarks working. Browser layout verification was blocked because the browser access host was unavailable; static checks and Sass compilation passed.
+- Feature 03: preserved the supplied untracked feature specification. The browser access host remained unavailable; verification used temporary Playwright tooling with local Chrome instead. Closed the test browser and server and removed temporary tooling after verification. No dependencies or deployment configuration changed.

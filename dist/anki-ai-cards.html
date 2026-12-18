@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/2ea0628dce.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="/dist/css/main.css">
+  <title>ANKI AI FLASHCARDS</title>
+</head>
+<body>
+  <div class="container">
+  <header class="hd">
+    <!-- the menu button-->
+    <i class="far fa-compass"></i>
+  </header>
+  <!-- the menu -->
+  <nav class="menu">
+      <ul class="menu-nav">
+        <!-- name -->
+        <div class="name-heading">Heidi Stark</div>
+        <!-- line -->
+        <div class="line"></div>
+        <!-- the link list -->
+        <li class="item-po">
+          <a href="../index.html" class="menu-link">PORTFOLIO</a>
+        </li>
+        <li class="item-ml">
+          <a href="../#machine-learning" class="menu-link">Machine Learning</a>
+        </li>
+        <li class="item-da">
+          <a href="../#artificial-intelligence" class="menu-link">Artificial Intelligence</a>
+        </li>
+        <li class="item-sdai">
+          <a href="../#software-development-with-ai" class="menu-link">Software development with AI</a>
+        </li>
+        <li class="item-ab">
+          <a href="../dist/about.html" class="menu-link">About</a>
+        </li>
+        <li class="item-co">
+          <a href="../dist/contact.html" class="menu-link">Contact</a>
+        </li>
+        <div class="about-icon">
+          <i class="far fa-user-circle"></i>
+        </div>
+        <div class="contact-icon">
+          <i class="far fa-envelope"></i>
+        </div>
+      </ul>
+    </nav>
+    <main class="project-page">
+      <a class="project-back" href="../#software-development-with-ai"><span aria-hidden="true">&larr;</span> Back</a>
+      <h1 class="project-title">ANKI AI FLASHCARDS</h1>
+      <h2 class="project-category">SOFTWARE DEVELOPMENT WITH AI</h2>
+      <section class="project-overview" aria-labelledby="overview-heading">
+        <h2 id="overview-heading">Project overview</h2>
+        <p>Having lived in Spain, I developed a love for learning Spanish. To spend less time creating flashcards and more time studying, I built <strong>an AI-powered Anki add-on</strong> that turns a single Spanish word into a ready-to-study flashcard. Using Google Gemini and an external image library, it automatically generates an English translation, a Spanish definition, a natural example sentence, and a relevant image, all directly within Anki.</p>
+      </section>
+      <section class="project-overview" aria-labelledby="tech-stack-heading">
+        <h2 id="tech-stack-heading">Tech stack</h2>
+        <ul>
+          <li><strong>Python</strong> &ndash; Core programming language for the add-on and application logic.</li>
+          <li><strong>PyQt</strong> &ndash; Graphical user interface integrated directly into Anki.</li>
+          <li><strong>Anki API</strong> &ndash; Flashcard creation, deck selection, and media management.</li>
+          <li><strong>Google Gemini API</strong> &ndash; AI-powered generation of translations, definitions, and example sentences.</li>
+          <li><strong>Image Search API</strong> &ndash; Retrieval of relevant images from external image libraries.</li>
+          <li><strong>Pydantic</strong> &ndash; Data validation and structured AI responses.</li>
+          <li><strong>Keyring</strong> &ndash; Secure API key storage using Windows Credential Manager.</li>
+          <li><strong>REST APIs and JSON</strong> &ndash; Communication with external services.</li>
+        </ul>
+      </section>
+      <section class="project-overview" aria-labelledby="architecture-heading">
+        <h2 id="architecture-heading">Architecture</h2>
+        <p>The project follows a <strong>layered architecture</strong> that incorporates the <strong>ports and adapters pattern</strong> to separate the user interface, application logic, and external services. This modular design improves maintainability and makes it easier to support alternative AI models, image providers, and additional languages in the future.</p>
+      </section>
+      <section class="project-overview" aria-labelledby="features-heading">
+        <h2 id="features-heading">Key Features</h2>
+        <ul>
+          <li>AI-powered vocabulary generation</li>
+          <li>Automatic image retrieval</li>
+          <li>Customizable deck and AI model selection</li>
+          <li>Secure API key management</li>
+          <li>Native integration with Anki</li>
+        </ul>
+      </section>
+      <section class="project-overview" aria-labelledby="challenges-heading">
+        <h2 id="challenges-heading">Technical Challenges and Solutions</h2>
+        <ul>
+          <li><strong>Secure API credential management</strong>
+            <p>To protect users' API keys, I implemented secure credential storage using Python's Keyring library and Windows Credential Manager, avoiding the need to store sensitive information in plain text or configuration files.</p>
+          </li>
+          <li><strong>AI-generated data validation</strong>
+            <p>AI-generated responses can be inconsistent in structure and format. I used Pydantic to define a structured data model and validate responses before creating flashcards, ensuring that all required fields are present and correctly typed.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="project-overview" aria-labelledby="testing-heading">
+        <h2 id="testing-heading">Testing and Quality Assurance</h2>
+        <p>I manually tested the add-on within Anki to verify flashcard generation, API integrations, and the user interface. I also tested the installation on a second laptop to evaluate the first-time user experience and identify potential dependency and configuration issues.</p>
+      </section>
+      <section class="project-overview" aria-labelledby="improvements-heading">
+        <h2 id="improvements-heading">Future Improvements</h2>
+        <ul>
+          <li>Support for additional languages.</li>
+          <li>Integration with alternative AI and image providers.</li>
+        </ul>
+      </section>
+      <section class="project-overview" aria-labelledby="resources-heading">
+        <h2 id="resources-heading">Demo and Source code</h2>
+        <a class="project-source" href="https://github.com/hsairanen/ankiweb_cards">Source code</a>
+      </section>
+    </main>
+  </div>
+  <script src="/dist/js/main.js"></script>
+</body>
+</html>
