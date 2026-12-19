@@ -51,6 +51,15 @@ Reflect the actual state of the project, not the intended state.
 
 - [x] Added one line of space between adjacent biography paragraphs. Compiled with Node Sass and verified the CSS change is scoped to the About page.
 
+### Project detail paragraph spacing
+
+- [x] Matched the About page by adding one line of space between consecutive paragraphs in project detail sections.
+
+### Homepage viewport
+
+- [x] Set the homepage viewport to device width at an initial scale of 1 so the existing responsive styles apply on mobile.
+- [x] Verified in local headless Chrome at 320×568, 390×844, 844×390, 768×1024, and 1440×900 with external requests blocked. Each reported the expected width, scale of 1, correct 768px breakpoint behavior, full-height hero, and no horizontal container overflow.
+
 ## In Progress
 
 - None.

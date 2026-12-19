@@ -561,6 +561,8 @@ sizes */
     .project-page .project-overview ul {
       font-size: 20px;
       line-height: 1.6; }
+    .project-page .project-overview p + p {
+      margin-top: 1lh; }
     .project-page .project-overview ul {
       padding-left: 1.5rem; }
     .project-page .project-overview li + li {
